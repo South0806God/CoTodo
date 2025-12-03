@@ -1,0 +1,5 @@
+{
+  "name": "CodeDojo",
+  "description": "A personal AI-powered code training ground where developers manage tasks and receive automated code reviews and scoring from Gemini.",
+  "requestFramePermissions": []
+}
